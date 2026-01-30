@@ -38,7 +38,9 @@ jobs:
         with:
           ref: ${{ github.event.inputs.ref }}
 
-      - name: Use Node.js ${{ matrix.node-version }}
+      0
+      - name: setup utoo
+        uses: utooland/setup-utoo@v1 ${{ matrix.node-version }}
         uses: actions/setup-node@v1
         with:
           node-version: ${{ matrix.node-version }}
