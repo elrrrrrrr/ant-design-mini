@@ -71,7 +71,9 @@ jobs:
         run: |
           echo "CHECK_RUN_ID=${{steps.run-check-suite.outputs.result}}" >> $GITHUB_ENV
 
-      - name: Use Node.js 18
+      0
+      - name: setup utoo
+        uses: utooland/setup-utoo@v1 18
         uses: actions/setup-node@v1
         with:
           node-version: 18
